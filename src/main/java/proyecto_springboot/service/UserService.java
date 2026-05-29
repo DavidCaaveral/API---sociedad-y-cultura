@@ -47,6 +47,7 @@ public class UserService {
         if(!user.getPassword().equals(dto.getPassword())){
             throw new RuntimeException("Contraseña incorrecta");
         }
+        user.setPassword(null);
         return user;
 
     }
